@@ -1,8 +1,7 @@
 {
   "appId": "com.kikiandriani.fruitmatch3",
   "appName": "FRUIT MATCH 3",
-  "webDir": "www",
-  "bundledWebRuntime": false,
+  "webDir": ".",
   "android": {
     "allowMixedContent": true,
     "backgroundColor": "#ff6b6b"
