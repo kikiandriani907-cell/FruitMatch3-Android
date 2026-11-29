@@ -1,0 +1,18 @@
+{
+  "name": "FRUIT MATCH 3",
+  "short_name": "Fruit Match 3",
+  "description": "Game mencocokkan 3 buah segar dengan 50 level menantang.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#fff5eb",
+  "theme_color": "#ff5e62",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/415/415733.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
